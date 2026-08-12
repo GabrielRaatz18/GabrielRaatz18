@@ -47,7 +47,7 @@ Sistema de gestão para negócios de bordado — especificação e documentaçã
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=GabrielRaatz18&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://ghstats.dev/api/mini?username=GabrielRaatz18&metric=streak&color=58a6ff" alt="GitHub Streak" />
 </p>
 
 ---
