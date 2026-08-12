@@ -46,10 +46,6 @@ Sistema de gestão para negócios de bordado — especificação e documentaçã
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GabrielRaatz18&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://ghstats.dev/api/mini?username=GabrielRaatz18&metric=streak&color=58a6ff" alt="GitHub Streak" />
-</p>
-
 ---
 
 ### 📬 Contato
