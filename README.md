@@ -34,7 +34,7 @@
 #### 🧵 Stelus
 Sistema de gestão para negócios de bordado — especificação e documentação de requisitos desenvolvidas em conjunto com o dono do sistema, cobrindo controle de pedidos, produção e processos do negócio.
 
-> Substitua o link abaixo pelo repositório real do projeto quando ele estiver publicado:
+
 > `https://github.com/GabrielRaatz18/stelus`
 
 ---
