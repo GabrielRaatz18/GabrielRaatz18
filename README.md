@@ -1,14 +1,13 @@
 <h1 align="center">Olá, eu sou o Gabriel 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Especifica%C3%A7%C3%A3o+e+desenvolvimento+de+software;Trabalhando+no+Stelus+%E2%9C%A8;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=An%C3%A1lise+e+desenvolvimento+de+sistemas;Trabalhando+no+Stelus+%E2%9C%A8;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🚀 Sobre mim
-
-- 🔭 Trabalho com **especificação e desenvolvimento de sistemas de software**
+- 🔭 Trabalho com **análise e desenvolvimento de sistemas**
 - 🧵 Atualmente desenvolvendo o **Stelus**, um sistema de gestão para negócios de bordado
 - 🌱 Sempre estudando novas linguagens e boas práticas de arquitetura de software
 - 📫 Como me encontrar: **gabriel.ha.raatz@gmail.com**
@@ -16,7 +15,6 @@
 ---
 
 ### 🛠️ Tecnologias e ferramentas
-
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
@@ -30,17 +28,14 @@
 ---
 
 ### 📌 Projetos em destaque
-
 #### 🧵 Stelus
 Sistema de gestão para negócios de bordado — especificação e documentação de requisitos desenvolvidas em conjunto com o dono do sistema, cobrindo controle de pedidos, produção e processos do negócio.
-
 
 > `https://github.com/GabrielRaatz18/stelus`
 
 ---
 
 ### 📊 Estatísticas do GitHub
-
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=GabrielRaatz18&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GabrielRaatz18&layout=compact&theme=tokyonight&hide_border=true" />
@@ -49,7 +44,6 @@ Sistema de gestão para negócios de bordado — especificação e documentaçã
 ---
 
 ### 📬 Contato
-
 <p align="left">
   <a href="mailto:gabriel.ha.raatz@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
